@@ -12,7 +12,7 @@
     {
       "id": "discord",
       "label": "Discord",
-      "url": "https://discord.gg/fs4WyaQPA",
+      "url": "https://discord.gg/m8VUNWU3PP",
       "icon": "assets/discord.svg",
       "color": "#5865f2"
     },
@@ -64,16 +64,6 @@
         "Guest checkout available"
       ],
       "icon": "assets/buymeacoffee.svg"
-    },
-    {
-      "id": "paypal",
-      "label": "Support with PayPal",
-      "url": "https://www.paypal.com/donate/?business=KLHSZPXTSVSAU&no_recurring=0&item_name=I%27ve+donated+to+lots+of+small+creators+for+their+useful+little+tools%2C+now+I+create+them.+Dig+one?+I%27d+love+your+support.&currency_code=AUD",
-      "notes": [
-        "Guest checkout available",
-        "Least preferred option"
-      ],
-      "icon": "assets/paypal.svg"
     }
   ],
   "feedback": {

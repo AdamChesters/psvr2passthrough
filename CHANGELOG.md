@@ -2,6 +2,12 @@
 
 ### This is not expected to be perfect 1:1 of in headset passthrough at this Alpha stage but it is veeeeery usable. 
 
+## v0.6.3-alpha
+
+- New Discord invite link in the support panel and README.
+- PayPal removed from the support panel; GitHub Sponsors and Buy Me a Coffee remain.
+- Passthrough, camera and layer behaviour are unchanged.
+
 ## v0.6.2-alpha
 
 - The configuration GUI button is now **Feedback / Support**.
