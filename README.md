@@ -185,7 +185,7 @@ Meme courtesy of Sgt.Ozone.
 ## Feedback and support
 
 <p align="center">
-  <a href="https://discord.gg/fs4WyaQPA"><img src="assets/support/social-discord.svg" width="38" height="38" alt="Discord" title="Discord"></a>
+  <a href="https://discord.gg/m8VUNWU3PP"><img src="assets/support/social-discord.svg" width="38" height="38" alt="Discord" title="Discord"></a>
   <a href="https://www.reddit.com/r/AdamChsLab/"><img src="assets/support/social-reddit.svg" width="38" height="38" alt="Reddit" title="Reddit"></a>
   <a href="https://github.com/AdamChesters"><img src="assets/support/social-github.svg" width="38" height="38" alt="GitHub" title="GitHub"></a>
   <a href="https://www.linkedin.com/in/adamchesters/"><img src="assets/support/social-linkedin.svg" width="38" height="38" alt="LinkedIn" title="LinkedIn"></a>
